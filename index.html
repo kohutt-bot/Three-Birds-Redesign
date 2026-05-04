@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Three Birds Coffee House | Easton, PA</title>
+    <meta
+      name="description"
+      content="Three Birds Coffee House is a neighborhood coffee house in Easton, Pennsylvania, known for handcrafted drinks, a historic setting, and a warm local atmosphere."
+    />
+    <link rel="icon" type="image/png" href="assets/footer-ring.png" />
+    <link rel="stylesheet" href="https://use.typekit.net/vdh0ywf.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top">
+          <img src="assets/threebirds-logo.png" alt="Three Birds Coffee House" />
+        </a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" class="main-nav">
+          <a class="current" href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="#footer">Contact Us</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero-band">
+        <div class="hero-inner reveal reveal-hero">
+          <div class="hero-intro">
+            <h1><span>This is</span> Three Birds Coffee House</h1>
+            <figure class="hero-photo reveal-item delay-2">
+              <img src="assets/pastry-latte.jpg" alt="Latte and pastry at Three Birds Coffee House" />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-grid">
+        <div class="guide-lines" aria-hidden="true">
+          <span class="guide-vertical"></span>
+        </div>
+
+        <article class="feature feature-top" id="about">
+          <div class="feature-media feature-media-left reveal reveal-left">
+            <img class="img-building reveal-item delay-1" src="assets/bull-mansion.png" alt="Three Birds Coffee House building exterior" />
+            <img class="img-aerial reveal-item delay-2" src="assets/easton-aerial.png" alt="Aerial view of downtown Easton" />
+            <img class="img-door reveal-item delay-3" src="assets/front-door.png" alt="Front entrance of the coffee house" />
+          </div>
+          <div class="feature-copy reveal reveal-right">
+            <p class="kicker">Your</p>
+            <h2>Neighborhood Coffee House</h2>
+            <p class="feature-text">Located here in Easton PA</p>
+            <a class="line-link" href="#visit"><span>Learn More</span></a>
+          </div>
+        </article>
+
+        <article class="feature feature-middle" id="menu">
+          <div class="feature-copy feature-copy-left reveal reveal-left">
+            <p class="kicker">Discover</p>
+            <h2>Our Handcrafted Menu</h2>
+            <p class="feature-text">Made with our in house roasted coffeebeans</p>
+            <a class="line-link line-link-left" href="menu.html"><span>Learn More</span></a>
+          </div>
+          <div class="feature-media feature-media-right reveal reveal-right">
+            <img class="img-latte-main reveal-item delay-1" src="assets/latte-blue.png" alt="Blue cup latte art" />
+            <img class="img-beans reveal-item delay-2" src="assets/coffee-beans.png" alt="Coffee cups and beans flatlay" />
+            <img class="img-latte-small reveal-item delay-3" src="assets/latte-close.png" alt="Close view of latte art" />
+          </div>
+        </article>
+
+        <article class="feature feature-bottom" id="visit">
+          <div class="feature-media feature-media-left reveal reveal-left">
+            <img class="img-bar reveal-item delay-1" src="assets/espresso-bar.png" alt="Three Birds espresso bar" />
+            <img class="img-room reveal-item delay-2" src="assets/interior-room.png" alt="Interior seating area at Three Birds" />
+            <img class="img-patio reveal-item delay-3" src="assets/patio.png" alt="Outdoor patio seating" />
+          </div>
+          <div class="feature-copy reveal reveal-right">
+            <p class="kicker">Historic Building</p>
+            <h2>Historic Neiberhood</h2>
+            <p class="feature-text">Built in 1862</p>
+            <a class="line-link" href="https://maps.google.com/?q=226+Bushkill+Street+Easton+PA+18042"><span>Learn More</span></a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/footer-ring.png" alt="" />
+          <p>Copyright Three Birds 2026</p>
+        </div>
+        <nav class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="#about">About</a>
+          <a href="#footer">Contact</a>
+        </nav>
+        <nav class="footer-links">
+          <a href="#visit">Gallery</a>
+          <a href="#menu">FAQ</a>
+          <a href="https://www.google.com/search?q=Three+Birds+Coffee+House+Easton+PA+reviews">Reviews</a>
+          <a href="#top">Privacy Policy</a>
+        </nav>
+      </div>
+    </footer>
+
+    <dialog id="menu-dialog" class="menu-dialog" aria-labelledby="menu-dialog-title">
+      <div class="menu-dialog-header">
+        <div>
+          <p class="menu-kicker">Menu</p>
+          <h2 id="menu-dialog-title">Three Birds Snapshot</h2>
+        </div>
+        <button class="menu-dialog-close" type="button" data-close-menu aria-label="Close menu">
+          ×
+        </button>
+      </div>
+      <div class="menu-grid">
+        <article>
+          <h3>Coffee</h3>
+          <ul>
+            <li><span>Espresso Drinks</span><b>Daily</b></li>
+            <li><span>Pour Overs</span><b>Single cup</b></li>
+            <li><span>Cold Brew</span><b>House favorite</b></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Tea + More</h3>
+          <ul>
+            <li><span>Loose Leaf Tea</span><b>Curated</b></li>
+            <li><span>Hot Chocolate</span><b>Rich</b></li>
+            <li><span>Kombucha</span><b>Cold</b></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Bakery</h3>
+          <ul>
+            <li><span>Croissants</span><b>Fresh</b></li>
+            <li><span>Muffins</span><b>Morning</b></li>
+            <li><span>Light Bites</span><b>Rotating</b></li>
+          </ul>
+        </article>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
